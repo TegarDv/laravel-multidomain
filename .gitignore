@@ -19,6 +19,21 @@
 /storage/*.key
 /storage/pail
 /vendor
+
+# Site symlinks (created by setup script, not committed)
+/sites/*/vendor
+/sites/*/node_modules
+
+# Site-specific generated files
+/sites/*/.env
+/sites/*/.env.backup
+/sites/*/.env.production
+/sites/*/public/build
+/sites/*/public/hot
+/sites/*/public/storage
+/sites/*/storage/*.key
+/sites/*/storage/pail
+
 Homestead.json
 Homestead.yaml
 Thumbs.db
